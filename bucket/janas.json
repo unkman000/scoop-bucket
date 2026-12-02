@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.28",
+    "version": "2026.12.01",
     "description": "Janas-LLM tools for CPU, GPU and Intel NPU",
     "homepage": "https://github.com/prabanta-dev/janas",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/prabanta-dev/janas/releases/download/v2026.11.28/janas-windows-x86_64.zip",
-            "hash": "e8c49bb958d83118c26d79109230830fe9da043cb083ed45d7376cba7ab3a1f2"
+            "url": "https://github.com/prabanta-dev/janas/releases/download/v2026.12.01/janas-windows-x86_64.zip",
+            "hash": "f91a98f3e0f2418ee2dfc03c2d1ceb8be9e27130c5cb38ce9f9aab028ff9f4ad"
         }
     },
     "extract_dir": "janas",
