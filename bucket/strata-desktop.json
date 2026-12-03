@@ -1,0 +1,43 @@
+{
+    "version": "0.2.16",
+    "description": "Strata Desktop - desktop environment for local AI model orchestration",
+    "homepage": "https://github.com/Niko1221/Strata",
+    "license": "MIT",
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.16/Strata-0.2.16-windows-x64-setup.exe",
+    "hash": "sha256:cfb9b3ad37ded1e1b380f6111dfcae4de2db3a4de55b85f211fb01cde69e8101",
+    "depends": "7zip",
+    "installer": {
+        "script": [
+            "$installer = Join-Path $dir 'Strata-$version-windows-x64-setup.exe'",
+            "$payloadDir = Join-Path $dir 'payload'",
+            "New-Item -ItemType Directory -Path $payloadDir -Force | Out-Null",
+            "7z x $installer \"-o$payloadDir\" -y | Out-Null",
+            "if ($LASTEXITCODE -ne 0) { throw 'Failed to extract the Strata NSIS installer.' }",
+            "$payloadArchive = Get-ChildItem $payloadDir -Filter '*.7z' -File -Recurse | Select-Object -First 1",
+            "if ($payloadArchive) {",
+            "    7z x $payloadArchive.FullName \"-o$dir\" -y | Out-Null",
+            "    if ($LASTEXITCODE -ne 0) { throw 'Failed to extract the Strata application payload.' }",
+            "} else {",
+            "    Get-ChildItem $payloadDir -Force | Copy-Item -Destination $dir -Recurse -Force",
+            "}",
+            "Remove-Item $installer -Force",
+            "Remove-Item $payloadDir -Recurse -Force"
+        ]
+    },
+    "shortcuts": [
+        [
+            "strata-desktop.exe",
+            "Strata Desktop"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Niko1221/Strata"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe",
+        "hash": {
+            "url": "https://github.com/Niko1221/Strata/releases/download/v$version/Strata-$version-windows-x64-setup.exe",
+            "mode": "download"
+        }
+    }
+}
