@@ -8,7 +8,7 @@
     "depends": "7zip",
     "installer": {
         "script": [
-            "$installer = Join-Path $dir 'Strata-$version-windows-x64-setup.exe'",
+            "$installer = Join-Path $dir \"Strata-$version-windows-x64-setup.exe\"",
             "$payloadDir = Join-Path $dir 'payload'",
             "New-Item -ItemType Directory -Path $payloadDir -Force | Out-Null",
             "7z x $installer \"-o$payloadDir\" -y | Out-Null",
