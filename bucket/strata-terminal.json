@@ -1,0 +1,19 @@
+{
+    "version": "0.2.24",
+    "description": "Strata Terminal - command-line interface for local AI inference",
+    "homepage": "https://github.com/Niko1221/Strata",
+    "license": "MIT",
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.24/strata-control-0.1.72-windows-x86_64.zip",
+    "hash": "fd3516d58f453055848348030e32d17ca063a93749c1b1eb8d252daa34c94af5",
+    "bin": [
+        [
+            "bin/strata.cmd",
+            "strata"
+        ]
+    ],
+    "post_install": [
+        "$feed = 'https://github.com/Niko1221/Strata/releases/download/v$version'",
+        "& (Join-Path $dir 'bin/strata.cmd') update --check --no-engine --feed $feed",
+        "if ($LASTEXITCODE -ne 0) { throw 'Strata Terminal release signature verification failed.' }"
+    ]
+}
