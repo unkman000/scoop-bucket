@@ -12,7 +12,7 @@
         ]
     ],
     "post_install": [
-        "$feed = 'https://github.com/Niko1221/Strata/releases/download/v$version'",
+        "$feed = \"https://github.com/Niko1221/Strata/releases/download/v$version\"",
         "& (Join-Path $dir 'bin/strata.cmd') update --check --no-engine --feed $feed",
         "if ($LASTEXITCODE -ne 0) { throw 'Strata Terminal release signature verification failed.' }"
     ]
