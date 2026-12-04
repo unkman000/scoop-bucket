@@ -1,10 +1,10 @@
 {
-    "version": "0.2.16",
+    "version": "0.2.25",
     "description": "Strata Desktop - desktop environment for local AI model orchestration",
     "homepage": "https://github.com/Niko1221/Strata",
     "license": "MIT",
-    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.16/Strata-0.2.16-windows-x64-setup.exe",
-    "hash": "sha256:cfb9b3ad37ded1e1b380f6111dfcae4de2db3a4de55b85f211fb01cde69e8101",
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.25/Strata-0.2.25-windows-x64-setup.exe",
+    "hash": "736a4a1998e6e061bf4fba21f4786345ae1183764b6e6b93f532b0efbe52a0f8",
     "depends": "7zip",
     "installer": {
         "script": [
