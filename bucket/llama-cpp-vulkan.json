@@ -1,10 +1,10 @@
 {
-    "version": "prism-b12232-f702476",
+    "version": "prism-b12303-ba8becb",
     "description": "llama.cpp - LLM inference in C/C++ (Vulkan, x64)",
     "homepage": "https://github.com/PrismML-Eng/llama.cpp",
     "license": "MIT",
-    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12232-f702476/llama-prism-b12232-f702476-bin-win-vulkan-x64.zip",
-    "hash": "9c9799c56a5290079fe0b40be79278eb54ba2c07392a33e1f67dd3df6f3ffcfc",
+    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12303-ba8becb/llama-prism-b12303-ba8becb-bin-win-vulkan-x64.zip",
+    "hash": "602bfe00df2727161852bbce4cac051b67aa31918bb36cd26c6b305023b514e3",
     "bin": [
         "llama-batched-bench.exe",
         "llama-bench.exe",
