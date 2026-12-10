@@ -1,10 +1,10 @@
 {
-    "version": "prism-b12335-2a9effa",
+    "version": "prism-b12368-cefef7c",
     "description": "llama.cpp - LLM inference in C/C++ (CUDA 13.3, x64)",
     "homepage": "https://github.com/PrismML-Eng/llama.cpp",
     "license": "MIT",
-    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12335-2a9effa/llama-prism-b12335-2a9effa-bin-win-cuda-13.3-x64.zip",
-    "hash": "26f8f2af914f3d5689c09f3f8fd10b7f758a83a511448e1310edd5c245780b73",
+    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12368-cefef7c/llama-prism-b12368-cefef7c-bin-win-cuda-13.3-x64.zip",
+    "hash": "af5faf2aa4aa70be05882c9dd90d915730688ca4f4268c7d3374284eebe3068b",
     "bin": [
         "llama-batched-bench.exe",
         "llama-bench.exe",
