@@ -1,10 +1,10 @@
 {
-    "version": "prism-b12335-2a9effa",
+    "version": "prism-b12368-cefef7c",
     "description": "llama.cpp - LLM inference in C/C++ (SYCL, x64)",
     "homepage": "https://github.com/PrismML-Eng/llama.cpp",
     "license": "MIT",
-    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12335-2a9effa/llama-prism-b12335-2a9effa-bin-win-sycl-x64.zip",
-    "hash": "42740c5c88ddb47d6f0decf8b447a2e6fb576b21d79620435150b59493c3b9f2",
+    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12368-cefef7c/llama-prism-b12368-cefef7c-bin-win-sycl-x64.zip",
+    "hash": "cb7f0e4263ba91c78d0354be9a33416afd2be780c79bafc0674777f5eac698d5",
     "bin": "sycl-ls.exe",
     "checkver": {
         "github": "https://api.github.com/repos/PrismML-Eng/llama.cpp/releases/latest",
