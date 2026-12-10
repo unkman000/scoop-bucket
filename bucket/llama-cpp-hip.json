@@ -1,10 +1,10 @@
 {
-    "version": "prism-b12335-2a9effa",
+    "version": "prism-b12368-cefef7c",
     "description": "llama.cpp - LLM inference in C/C++ (HIP Radeon, x64)",
     "homepage": "https://github.com/PrismML-Eng/llama.cpp",
     "license": "MIT",
-    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12335-2a9effa/llama-prism-b12335-2a9effa-bin-win-hip-radeon-x64.zip",
-    "hash": "f242b7b30667c4d3ae5248d29070bb5897f7714c467f749588dbfb0928308351",
+    "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12368-cefef7c/llama-prism-b12368-cefef7c-bin-win-hip-radeon-x64.zip",
+    "hash": "3fa4d60de3d0937974604da74b83242b468935af99c4bac500fa7cefc99b0924",
     "bin": [
         "llama-batched-bench.exe",
         "llama-bench.exe",
