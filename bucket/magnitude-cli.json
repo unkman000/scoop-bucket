@@ -1,10 +1,10 @@
 {
-    "version": "0.3.25",
+    "version": "0.3.26",
     "description": "Magnitude CLI - command line frontend for Magnitude inference engine",
     "homepage": "https://github.com/magnitudedev/magnitude",
     "license": "Apache-2.0",
-    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.25/magnitude-cli-windows-x64-msvc.tar.gz",
-    "hash": "41c265485ecf57de64e802f5a583ca1538e9bb71597987cfb3cc6bb74426bf1d",
+    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.26/magnitude-cli-windows-x64-msvc.tar.gz",
+    "hash": "927aa47cf7d5e69d987ece5fe392795b12fac0516c5209e61bf9bd3bd6ebc866",
     "bin": "bin/magnitude-cli.exe",
     "checkver": {
         "url": "https://api.github.com/repos/magnitudedev/magnitude/releases/latest",
