@@ -1,10 +1,10 @@
 {
-    "version": "0.3.34",
+    "version": "0.3.35",
     "description": "Magnitude ACN - Agent Compute Node (inference engine backend service)",
     "homepage": "https://github.com/magnitudedev/magnitude",
     "license": "Apache-2.0",
-    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.34/magnitude-acn-windows-x64-msvc.tar.gz",
-    "hash": "e5988305cd750ade5355c7bf82007d4dc03538f64aa27b0e51f1150c4182b8e1",
+    "url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.35/magnitude-acn-windows-x64-msvc.tar.gz",
+    "hash": "ddc30c7c37f268f2c2e8aceb66b8f2d67049dd4804c29b9a4191f6255aaac3b4",
     "bin": "bin/magnitude-service.exe",
     "checkver": {
         "url": "https://api.github.com/repos/magnitudedev/magnitude/releases/latest",
