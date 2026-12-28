@@ -1,10 +1,10 @@
 {
-    "version": "0.1.206",
+    "version": "0.1.212",
     "description": "Cindy desktop client - open-source AI agent",
     "homepage": "https://github.com/makecindy/cindy",
     "license": "Apache-2.0",
-    "url": "https://github.com/makecindy/cindy/releases/download/v0.1.206/cindy-0.1.206-win32-x64-global.exe",
-    "hash": "5cbf489319b9643b730989a00bd20267d12d431748d8cc5f22ea51bfbf3351cb",
+    "url": "https://github.com/makecindy/cindy/releases/download/v0.1.212/cindy-0.1.212-win32-x64-global.exe",
+    "hash": "025bf28d600bb051ad6c8e6aa339741929e9622cd2b36437d19aa67a58e794e8",
     "depends": "7zip",
     "installer": {
         "script": [
