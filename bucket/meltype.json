@@ -1,10 +1,10 @@
 {
-    "version": "1.9.1",
+    "version": "2.0.0",
     "description": "Meltype - Japanese input method (IME) for Windows",
     "homepage": "https://github.com/yksr-melt/Meltype",
     "license": "MIT",
-    "url": "https://github.com/yksr-melt/Meltype/releases/download/v1.9.1/Meltype-1.9.1-windows.zip",
-    "hash": "5e1b3546befb171bd6b5508dea7e7fca0d49fad062f06f13d7518afa9db98623",
+    "url": "https://github.com/yksr-melt/Meltype/releases/download/v2.0.0/Meltype-2.0.0-windows.zip",
+    "hash": "f158196b945022168fb4a0e80fdead1d5dcf2772461b6b57717f1b9fe73fc947",
     "bin": "app/Meltype.exe",
     "shortcuts": [
         [
